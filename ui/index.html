@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Icons Roulette</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-theme="default">
+  <!-- Fondo ambiental + dibujos vectoriales minimalistas por estación -->
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="dot-grid"></div>
+    <div class="ambient-glow"></div>
+
+    <!-- Tema: Normal / Todas (constelaciones, aros y destellos finos) -->
+    <div class="doodles doodle-default">
+      <svg class="art art-tl" width="150" height="150" viewBox="0 0 150 150" fill="none">
+        <circle cx="52" cy="54" r="28" stroke="currentColor" stroke-width="1.1" stroke-dasharray="4 5"/>
+        <circle cx="84" cy="70" r="22" stroke="currentColor" stroke-width="1.1"/>
+        <path d="M24 24L27 31L34 34L27 37L24 44L21 37L14 34L21 31L24 24Z" stroke="currentColor" stroke-width="1.1"/>
+        <circle cx="116" cy="36" r="2.2" fill="currentColor"/>
+        <circle cx="128" cy="50" r="1.4" fill="currentColor"/>
+        <circle cx="38" cy="112" r="1.8" fill="currentColor"/>
+      </svg>
+      <svg class="art art-tr" width="160" height="160" viewBox="0 0 160 160" fill="none">
+        <path d="M98 28C84 34 76 50 82 66C88 82 106 88 122 80C108 82 96 72 92 58C88 45 91 34 98 28Z" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M46 42L48.5 48.5L55 51L48.5 53.5L46 60L43.5 53.5L37 51L43.5 48.5L46 42Z" stroke="currentColor" stroke-width="1.1"/>
+        <path d="M126 102L128 107L133 109L128 111L126 116L124 111L119 109L124 107L126 102Z" stroke="currentColor" stroke-width="1"/>
+        <circle cx="62" cy="96" r="1.8" fill="currentColor"/>
+      </svg>
+      <svg class="art art-bl" width="150" height="150" viewBox="0 0 150 150" fill="none">
+        <path d="M22 108C40 94 64 96 80 112C92 124 108 126 124 116" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 6"/>
+        <path d="M56 64L59 71L66 74L59 77L56 84L53 77L46 74L53 71L56 64Z" stroke="currentColor" stroke-width="1.1"/>
+        <circle cx="96" cy="86" r="10" stroke="currentColor" stroke-width="1"/>
+        <circle cx="32" cy="70" r="2" fill="currentColor"/>
+      </svg>
+      <svg class="art art-br" width="150" height="150" viewBox="0 0 150 150" fill="none">
+        <path d="M52 114L72 78L108 92L124 58" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/>
+        <circle cx="52" cy="114" r="3" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="72" cy="78" r="2.5" fill="currentColor"/>
+        <circle cx="108" cy="92" r="3" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="124" cy="58" r="2.5" fill="currentColor"/>
+        <path d="M92 40L94 45L99 47L94 49L92 54L90 49L85 47L90 45L92 40Z" stroke="currentColor" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- Tema: Otoño (hojas finas y brisa) -->
+    <div class="doodles doodle-autumn">
+      <svg class="art art-tl" width="160" height="160" viewBox="0 0 160 160" fill="none">
+        <path d="M40 112C38 78 62 46 106 38C100 82 74 108 40 112Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M32 120L94 50" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M58 90L54 68M74 72L92 70M66 80L82 86" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+        <path d="M22 44C36 36 52 38 64 46" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 5"/>
+      </svg>
+      <svg class="art art-tr" width="160" height="160" viewBox="0 0 160 160" fill="none">
+        <path d="M96 34L104 54L124 48L114 68L132 82L108 86L106 104L92 88L74 96L82 76L66 64L86 60L96 34Z" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round"/>
+        <path d="M96 64L84 116" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+        <circle cx="48" cy="60" r="2" fill="currentColor"/>
+        <circle cx="58" cy="46" r="1.4" fill="currentColor"/>
+      </svg>
+      <svg class="art art-bl" width="160" height="160" viewBox="0 0 160 160" fill="none">
+        <path d="M24 98C48 80 76 86 98 100C112 108 128 106 140 94" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/>
+        <path d="M38 118C56 106 76 110 92 120" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 5"/>
+        <path d="M52 54C66 44 84 48 90 62C74 70 58 66 52 54Z" stroke="currentColor" stroke-width="1.15"/>
+      </svg>
+      <svg class="art art-br" width="150" height="150" viewBox="0 0 150 150" fill="none">
+        <path d="M114 114C80 112 56 88 54 52C88 56 112 80 114 114Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M122 122L64 62" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M84 82L100 78M94 94L92 108" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- Tema: Halloween (luna, telaraña sutil y murciélagos minimalistas) -->
+    <div class="doodles doodle-halloween">
+      <svg class="art art-tl" width="160" height="160" viewBox="0 0 160 160" fill="none">
+        <path d="M0 0L128 32M0 0L98 98M0 0L32 128" stroke="currentColor" stroke-width="1"/>
+        <path d="M44 11C38 28 28 38 11 44" stroke="currentColor" stroke-width="1"/>
+        <path d="M82 21C70 52 52 70 21 82" stroke="currentColor" stroke-width="1"/>
+        <path d="M118 30C100 74 74 100 30 118" stroke="currentColor" stroke-width="1"/>
+      </svg>
+      <svg class="art art-tr" width="160" height="160" viewBox="0 0 160 160" fill="none">
+        <path d="M112 30C96 34 86 50 90 68C94 86 112 94 128 88C114 88 104 78 101 64C98 50 103 38 112 30Z" stroke="currentColor" stroke-width="1.25"/>
+        <path d="M36 68C44 58 54 60 60 66C66 60 76 58 84 68C76 66 70 70 66 74C63 70 57 70 54 74C50 70 44 66 36 68Z" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round"/>
+        <path d="M54 96C60 90 66 91 70 95C74 91 80 90 86 96C80 95 76 97 73 100C71 97 69 97 67 100C64 97 60 95 54 96Z" stroke="currentColor" stroke-width="1"/>
+      </svg>
+      <svg class="art art-bl" width="150" height="150" viewBox="0 0 150 150" fill="none">
+        <path d="M52 108V76C52 60 64 48 80 48C96 48 108 60 108 76V108L98 100L88 108L80 100L72 108L62 100L52 108Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+        <circle cx="71" cy="72" r="2.3" fill="currentColor"/>
+        <circle cx="89" cy="72" r="2.3" fill="currentColor"/>
+        <path d="M28 54L30 59L35 61L30 63L28 68L26 63L21 61L26 59L28 54Z" stroke="currentColor" stroke-width="1"/>
+      </svg>
+      <svg class="art art-br" width="150" height="150" viewBox="0 0 150 150" fill="none">
+        <path d="M84 60C84 52 90 48 96 48" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <ellipse cx="84" cy="88" rx="30" ry="24" stroke="currentColor" stroke-width="1.2"/>
+        <ellipse cx="84" cy="88" rx="15" ry="24" stroke="currentColor" stroke-width="1"/>
+        <circle cx="40" cy="64" r="1.8" fill="currentColor"/>
+        <circle cx="122" cy="54" r="2" fill="currentColor"/>
+      </svg>
+    </div>
+
+    <!-- Tema: Navidad (copos geométricos y estrellas de invierno) -->
+    <div class="doodles doodle-christmas">
+      <svg class="art art-tl" width="155" height="155" viewBox="0 0 155 155" fill="none">
+        <g transform="translate(76 76)" stroke="currentColor" stroke-width="1.15" stroke-linecap="round">
+          <line x1="0" y1="-44" x2="0" y2="44"/>
+          <line x1="-44" y1="0" x2="44" y2="0"/>
+          <line x1="-31" y1="-31" x2="31" y2="31"/>
+          <line x1="31" y1="-31" x2="-31" y2="31"/>
+          <path d="M-8 -32L0 -24L8 -32M-8 32L0 24L8 32M-32 -8L-24 0L-32 8M32 -8L24 0L32 8"/>
+          <circle cx="0" cy="0" r="8"/>
+        </g>
+      </svg>
+      <svg class="art art-tr" width="150" height="150" viewBox="0 0 150 150" fill="none">
+        <path d="M92 30L98 54L122 60L98 66L92 90L86 66L62 60L86 54L92 30Z" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round"/>
+        <path d="M44 82L47 91L56 94L47 97L44 106L41 97L32 94L41 91L44 82Z" stroke="currentColor" stroke-width="1"/>
+        <circle cx="118" cy="100" r="2.2" fill="currentColor"/>
+        <circle cx="48" cy="46" r="1.8" fill="currentColor"/>
+      </svg>
+      <svg class="art art-bl" width="150" height="150" viewBox="0 0 150 150" fill="none">
+        <path d="M74 36L50 72H62L42 104H106L86 72H98L74 36Z" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round"/>
+        <line x1="74" y1="104" x2="74" y2="118" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="38" cy="54" r="2" fill="currentColor"/>
+        <circle cx="110" cy="64" r="1.6" fill="currentColor"/>
+      </svg>
+      <svg class="art art-br" width="150" height="150" viewBox="0 0 150 150" fill="none">
+        <g transform="translate(88 86)" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+          <line x1="0" y1="-34" x2="0" y2="34"/>
+          <line x1="-34" y1="0" x2="34" y2="0"/>
+          <line x1="-24" y1="-24" x2="24" y2="24"/>
+          <line x1="24" y1="-24" x2="-24" y2="24"/>
+          <circle cx="0" cy="0" r="6"/>
+        </g>
+        <circle cx="42" cy="60" r="2" fill="currentColor"/>
+        <circle cx="48" cy="108" r="1.5" fill="currentColor"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Barra superior -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="12" r="5"></circle>
+            <circle cx="15" cy="12" r="5"></circle>
+          </svg>
+        </div>
+        <div>
+          <h1>Icons Roulette</h1>
+          <p id="catalog-subtitle" class="subtitle">Cargando catálogo...</p>
+        </div>
+      </div>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="roulette" role="tab" type="button">Ruleta</button>
+        <button class="tab-btn" data-tab="upload" role="tab" type="button">Subir conjunto</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <span id="next-id-pill" class="pill pill-neutral">Próximo ID: —</span>
+
+        <button id="btn-sound" class="icon-btn active-sound" title="Activar o silenciar sonido" type="button">
+          <svg id="icon-sound-on" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg id="icon-sound-off" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+
+        <button id="btn-refresh" class="icon-btn" title="Actualizar catálogo" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <polyline points="1 20 1 14 7 14"></polyline>
+            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Vista: Ruleta -->
+    <main id="view-roulette" class="view active">
+      <section class="controls-bar">
+        <div class="filter-group">
+          <span class="label">Categoría</span>
+          <div id="category-pills" class="pill-list"></div>
+        </div>
+
+        <div class="shape-toggle">
+          <span class="label">Vista de perfil</span>
+          <div class="segmented">
+            <button class="seg-btn active" data-shape="rounded" type="button">Cuadrado</button>
+            <button class="seg-btn" data-shape="circle" type="button">Circular</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="stage-card">
+        <!-- Esquinas decorativas minimalistas -->
+        <span class="corner-mark cm-tl" aria-hidden="true"></span>
+        <span class="corner-mark cm-tr" aria-hidden="true"></span>
+        <span class="corner-mark cm-bl" aria-hidden="true"></span>
+        <span class="corner-mark cm-br" aria-hidden="true"></span>
+
+        <div class="stage-top">
+          <div id="match-banner" class="match-banner idle">
+            <span id="match-badge" class="pill pill-neutral">En espera</span>
+            <span id="match-details" class="match-text">Elige una categoría y gira para encontrar un conjunto</span>
+          </div>
+        </div>
+
+        <div class="reels-wrapper">
+          <!-- Rodillo A -->
+          <div class="reel-column">
+            <div class="reel-header">
+              <span class="reel-title">Icon A</span>
+              <span id="label-id-a" class="id-tag">ID —</span>
+            </div>
+            <div class="reel-frame">
+              <div class="reel-viewport shape-rounded" id="viewport-a">
+                <div class="reel-strip" id="strip-a">
+                  <div class="reel-placeholder">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                      <circle cx="9" cy="9" r="2"></circle>
+                      <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path>
+                    </svg>
+                    <span>Listo para girar</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Conector central -->
+          <div class="connector-zone" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector" id="match-connector">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </div>
+            <div class="connector-line"></div>
+          </div>
+
+          <!-- Rodillo B -->
+          <div class="reel-column">
+            <div class="reel-header">
+              <span class="reel-title">Icon B</span>
+              <span id="label-id-b" class="id-tag">ID —</span>
+            </div>
+            <div class="reel-frame">
+              <div class="reel-viewport shape-rounded" id="viewport-b">
+                <div class="reel-strip" id="strip-b">
+                  <div class="reel-placeholder">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                      <circle cx="9" cy="9" r="2"></circle>
+                      <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path>
+                    </svg>
+                    <span>Listo para girar</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stage-actions">
+          <button id="btn-spin" class="btn btn-primary btn-lg" type="button">
+            <span class="btn-label">Girar ruleta</span>
+            <kbd class="kbd-hint">Espacio</kbd>
+          </button>
+
+          <div id="winner-actions" class="winner-actions hidden">
+            <button id="btn-download" class="btn btn-secondary" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Descargar icons</span>
+            </button>
+            <button id="btn-trash" class="btn btn-danger-ghost" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="3 6 5 6 21 6"></polyline>
+                <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+                <path d="M10 11v6"></path>
+                <path d="M14 11v6"></path>
+              </svg>
+              <span id="btn-trash-text">Marcar usado (Papelera)</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Vista: Subir conjunto -->
+    <main id="view-upload" class="view">
+      <section class="upload-card">
+        <span class="corner-mark cm-tl" aria-hidden="true"></span>
+        <span class="corner-mark cm-tr" aria-hidden="true"></span>
+        <span class="corner-mark cm-bl" aria-hidden="true"></span>
+        <span class="corner-mark cm-br" aria-hidden="true"></span>
+
+        <div class="upload-header">
+          <div>
+            <h2>Subir nuevo conjunto</h2>
+            <p class="subtitle">
+              Se renombrarán automáticamente en Drive como
+              <strong id="upload-next-preview" class="highlight-text">1 y 1.1</strong>
+            </p>
+          </div>
+
+          <div class="upload-controls">
+            <div class="shape-toggle">
+              <span class="label">Previsualizar</span>
+              <div class="segmented">
+                <button class="upload-seg-btn active" data-upload-shape="rounded" type="button">Cuadrado</button>
+                <button class="upload-seg-btn" data-upload-shape="circle" type="button">Circular</button>
+              </div>
+            </div>
+
+            <div class="select-group">
+              <label for="upload-category" class="label">Carpeta destino</label>
+              <select id="upload-category" class="select-input"></select>
+            </div>
+          </div>
+        </div>
+
+        <div id="upload-grid" class="dropzones-grid" data-shape="rounded">
+          <!-- Dropzone A -->
+          <label class="dropzone" id="dropzone-a" for="file-a">
+            <input type="file" id="file-a" accept="image/png,image/jpeg,image/webp" hidden />
+            <div class="dropzone-empty" id="empty-a">
+              <div class="dz-silhouette">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="17 8 12 3 7 8"></polyline>
+                  <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+              </div>
+              <span class="dz-title">Imagen principal (<span class="auto-id-a">1</span>)</span>
+              <span class="dz-hint">Haz clic o arrastra PNG, JPG o WEBP</span>
+            </div>
+            <div class="dropzone-preview hidden" id="preview-wrap-a">
+              <div class="preview-img-shell" id="preview-shell-a">
+                <img id="preview-img-a" alt="Vista previa A" />
+              </div>
+              <div class="preview-meta">
+                <span id="preview-name-a" class="file-name"></span>
+                <span class="pill pill-info auto-id-a-tag">ID 1</span>
+              </div>
+            </div>
+          </label>
+
+          <!-- Dropzone B -->
+          <label class="dropzone" id="dropzone-b" for="file-b">
+            <input type="file" id="file-b" accept="image/png,image/jpeg,image/webp" hidden />
+            <div class="dropzone-empty" id="empty-b">
+              <div class="dz-silhouette">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="17 8 12 3 7 8"></polyline>
+                  <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+              </div>
+              <span class="dz-title">Imagen pareja (<span class="auto-id-b">1.1</span>)</span>
+              <span class="dz-hint">Haz clic o arrastra PNG, JPG o WEBP</span>
+            </div>
+            <div class="dropzone-preview hidden" id="preview-wrap-b">
+              <div class="preview-img-shell" id="preview-shell-b">
+                <img id="preview-img-b" alt="Vista previa B" />
+              </div>
+              <div class="preview-meta">
+                <span id="preview-name-b" class="file-name"></span>
+                <span class="pill pill-info auto-id-b-tag">ID 1.1</span>
+              </div>
+            </div>
+          </label>
+        </div>
+
+        <div class="upload-footer">
+          <button id="btn-clear-upload" class="btn btn-ghost" type="button">Limpiar selección</button>
+          <button id="btn-upload" class="btn btn-primary" type="button" disabled>Subir conjunto a Drive</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast de estado -->
+    <div id="toast" class="toast hidden" role="status"></div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

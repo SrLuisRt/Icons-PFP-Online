@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+config/credentials.json
+config/token.json
+config/settings.json
+build/
+dist/
+*.spec
